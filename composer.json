@@ -1,0 +1,27 @@
+{
+    "name": "flyokai/shopware-connector",
+    "description": "Shopware-side channel-dispatcher client for Flyokai marketplace services. Clean-room Flyokai package, built directly on flyokai/amp-channel-dispatcher.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "amphp/amp": "^3",
+        "amphp/socket": "^2",
+        "amphp/byte-stream": "^2",
+        "flyokai/amp-channel-dispatcher": "dev-dev",
+        "flyokai/data-service-message": "dev-dev",
+        "flyokai/marketplace-service-message": "dev-dev",
+        "league/uri": "^7"
+    },
+    "minimum-stability": "dev",
+    "autoload": {
+        "psr-4": {
+            "Flyokai\\ShopwareConnector\\": "src/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-dev": "1.0.x-dev"
+        }
+    }
+}
