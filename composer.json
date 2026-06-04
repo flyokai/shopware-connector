@@ -8,9 +8,9 @@
         "amphp/amp": "^3",
         "amphp/socket": "^2",
         "amphp/byte-stream": "^2",
-        "flyokai/amp-channel-dispatcher": "dev-dev",
-        "flyokai/data-service-message": "dev-dev",
-        "flyokai/marketplace-service-message": "dev-dev",
+        "flyokai/amp-channel-dispatcher": "self.version",
+        "flyokai/data-service-message": "self.version",
+        "flyokai/marketplace-service-message": "self.version",
         "league/uri": "^7"
     },
     "minimum-stability": "dev",
